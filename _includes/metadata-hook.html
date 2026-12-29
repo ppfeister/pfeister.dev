@@ -1,0 +1,48 @@
+<style>
+  #sidebar #avatar {
+    display: none;
+  }
+
+  #sidebar .profile-wrapper {
+    margin-bottom: 2rem;
+  }
+
+  #sidebar .site-title {
+    margin: 0 0 0.4rem;
+  }
+
+  #sidebar .site-subtitle {
+    height: auto;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    word-spacing: normal;
+  }
+
+  #sidebar .site-author {
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  #sidebar .site-author:hover,
+  #sidebar .site-author:focus-visible {
+    color: var(--sidebar-active-color);
+    text-decoration: underline;
+  }
+</style>
+
+<script>
+  (() => {
+    const url = new URL(location.href);
+    const path = url.pathname.toLowerCase();
+
+    if (path === url.pathname) return;
+
+    const isLowerSection = /^\/(cve|cves)(\/|$)/.test(path);
+    const isCVE = /^\/cve-\d{4}-\d{4,}\/?$/.test(path);
+
+    if (!isLowerSection && !isCVE) return;
+
+    url.pathname = path;
+    location.replace(url.href);
+  })();
+</script>
