@@ -28,7 +28,7 @@ description: >- # used by seo meta and the atom feed
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://borrowedtrust.dev"
+url: "https://pfeister.dev"
 
 github:
   username: ppfeister # change to your GitHub username
@@ -40,7 +40,7 @@ social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: Paul Pfeister
-  email: public@borrowedtrust.dev # change to your email address
+  email: public@pfeister.dev # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
@@ -136,15 +136,15 @@ comments:
     issue_term: # < url | pathname | title | ...>
   # Giscus options › https://giscus.app
   giscus:
-    repo: borrowedtrust/borrowedtrust.github.io # <gh-username>/<repo>
-    repo_id: R_kgDOWkdTQg
-    category: giscus
-    category_id: DIC_kwDOWkdTQs4DOjcD
-    mapping: pathname # optional, default to 'pathname'
-    strict: 1 # optional, default to '0'
-    input_position: bottom # optional, default to 'bottom'
-    lang: en # optional, default to the value of `site.lang`
-    reactions_enabled: 1 # optional, default to the value of `1`
+    repo: # <gh-username>/<repo>
+    repo_id:
+    category:
+    category_id:
+    mapping: # optional, default to 'pathname'
+    strict: # optional, default to '0'
+    input_position: # optional, default to 'bottom'
+    lang: # optional, default to the value of `site.lang`
+    reactions_enabled: # optional, default to the value of `1`
 
 # Self-hosted static assets, optional › https://github.com/cotes2020/chirpy-static-assets
 assets:
