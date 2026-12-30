@@ -94,7 +94,7 @@ standalone_cves:
           {% endif %}
         </td>
         <td>
-          {% assign product = article.cves[id].product | strip %}
+          {% assign product = article.cves[id].product | strip | downcase %}
           {% if product != empty %}[{{ product | escape }}] {% endif %}
           {{ article.title | default: "CVE.org ↗" | escape }}
         </td>
